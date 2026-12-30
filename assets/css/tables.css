@@ -1,0 +1,73 @@
+/* ============================================================================
+ * D06 (Bouyala) : Styles visuels de la gestion des tables du restaurant
+ * ============================================================================ */
+
+.tables-summary {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 1.75rem;
+}
+
+.tables-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 1.25rem;
+}
+
+.table-card {
+    background: var(--surface);
+    border: 1.5px solid var(--border);
+    border-radius: var(--radius-md);
+    padding: 1.35rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+    transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.table-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+.table-card.maintenance {
+    border-style: dashed;
+    background: #F6F3EE;
+}
+
+.table-card-top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 0.5rem;
+}
+
+.table-num {
+    display: inline-grid;
+    place-items: center;
+    min-width: 52px;
+    height: 44px;
+    padding: 0 0.6rem;
+    border-radius: var(--radius-sm);
+    background: var(--green);
+    color: var(--gold);
+    font-family: var(--font-serif);
+    font-weight: 700;
+    font-size: 1.05rem;
+}
+
+.table-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    font-size: 0.84rem;
+    color: var(--ink-muted);
+}
+
+.table-actions {
+    display: flex;
+    gap: 0.5rem;
+    padding-top: 0.75rem;
+    border-top: 1px solid var(--border);
+}
