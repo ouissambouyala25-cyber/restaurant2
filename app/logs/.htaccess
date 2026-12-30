@@ -1,0 +1,8 @@
+# D19 : Interdire l'accès HTTP direct aux journaux d'e-mails
+<IfModule mod_authz_core.c>
+    Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+</IfModule>
