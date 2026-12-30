@@ -1,0 +1,205 @@
+/* ============================================================================
+ * D17 / D18 (Benchinech & Bouyala) : Espace administrateur & tableau de bord
+ * ============================================================================ */
+
+.admin-header-bar {
+    background: var(--green);
+    color: var(--cream);
+    padding: 1.75rem 0 0;
+}
+
+.admin-header-top {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1.25rem;
+}
+
+.admin-header-top h1 {
+    color: var(--cream);
+    font-size: 1.85rem;
+    margin: 0;
+}
+
+.admin-nav-tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.35rem;
+}
+
+.admin-tab {
+    padding: 0.72rem 1.2rem;
+    color: rgba(250, 246, 239, 0.82);
+    font-size: 0.88rem;
+    font-weight: 500;
+    border-radius: var(--radius-sm) var(--radius-sm) 0 0;
+    transition: all var(--transition);
+}
+
+.admin-tab:hover {
+    background: rgba(250, 246, 239, 0.12);
+    color: var(--cream);
+}
+
+.admin-tab.active {
+    background: var(--cream);
+    color: var(--green);
+    font-weight: 700;
+}
+
+.admin-content {
+    padding: 2.25rem 0 4rem;
+}
+
+/* KPIs */
+.kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1.25rem;
+    margin-bottom: 2rem;
+}
+
+.kpi-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-left: 4px solid var(--gold);
+    border-radius: var(--radius-md);
+    padding: 1.35rem 1.4rem;
+    box-shadow: var(--shadow-sm);
+}
+
+.kpi-card.green { border-left-color: var(--green); }
+.kpi-card.terracotta { border-left-color: var(--terracotta); }
+
+.kpi-label {
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: var(--ink-muted);
+    margin-bottom: 0.35rem;
+}
+
+.kpi-value {
+    font-family: var(--font-serif);
+    font-size: 1.95rem;
+    font-weight: 700;
+    color: var(--green);
+    line-height: 1.1;
+}
+
+.kpi-sub {
+    font-size: 0.82rem;
+    color: var(--ink-muted);
+    margin-top: 0.3rem;
+}
+
+/* Graphique ventes CSS pur */
+.dashboard-grid {
+    display: grid;
+    grid-template-columns: 1.35fr 0.65fr;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+}
+
+.chart-bars {
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 0.75rem;
+    align-items: end;
+    height: 190px;
+    padding-top: 1.5rem;
+}
+
+.chart-col {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    height: 100%;
+    justify-content: flex-end;
+    gap: 0.4rem;
+}
+
+.chart-val {
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: var(--green);
+}
+
+.chart-bar {
+    width: 100%;
+    max-width: 44px;
+    background: linear-gradient(180deg, var(--terracotta) 0%, var(--green) 100%);
+    border-radius: 6px 6px 0 0;
+    min-height: 6px;
+    transition: opacity var(--transition);
+}
+
+.chart-label {
+    font-size: 0.78rem;
+    color: var(--ink-muted);
+}
+
+.admin-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.filter-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    align-items: center;
+}
+
+.filter-form .form-control {
+    width: auto;
+    min-width: 170px;
+    padding: 0.55rem 0.85rem;
+}
+
+.inline-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem;
+    align-items: center;
+}
+
+.inline-form {
+    display: inline-flex;
+    gap: 0.4rem;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.inline-form .form-control {
+    width: auto;
+    padding: 0.38rem 0.6rem;
+    font-size: 0.82rem;
+}
+
+.top-plat-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.65rem 0;
+    border-bottom: 1px solid var(--border);
+    font-size: 0.9rem;
+}
+
+.top-plat-row:last-child {
+    border-bottom: none;
+}
+
+.category-manager-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 1.5rem;
+    margin-top: 2rem;
+}
