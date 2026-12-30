@@ -1,0 +1,130 @@
+/* ============================================================================
+ * D10 / D11 / D12 (Bouyala & Benchinech) : Styles de réservation de tables
+ * ============================================================================ */
+
+.reservation-layout {
+    display: grid;
+    grid-template-columns: 1.35fr 0.65fr;
+    gap: 2.25rem;
+    align-items: start;
+}
+
+.slots-section {
+    margin: 1.25rem 0 1.5rem;
+}
+
+.slots-group-label {
+    font-size: 0.78rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    color: var(--ink-muted);
+    margin: 0.9rem 0 0.5rem;
+}
+
+.slots-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+}
+
+.slot-btn {
+    padding: 0.62rem 1.05rem;
+    border-radius: var(--radius-sm);
+    border: 1.5px solid var(--border-strong);
+    background: #fff;
+    color: var(--green);
+    font-family: var(--font-sans);
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all var(--transition);
+}
+
+.slot-btn:hover:not(:disabled) {
+    border-color: var(--green);
+    background: var(--green-soft);
+}
+
+.slot-btn.selected {
+    background: var(--green);
+    border-color: var(--green);
+    color: var(--cream);
+    box-shadow: 0 4px 12px rgba(31, 61, 47, 0.25);
+}
+
+.slot-btn:disabled {
+    background: #EFECE6;
+    border-color: #DCD6CB;
+    color: #9A958C;
+    text-decoration: line-through;
+    cursor: not-allowed;
+}
+
+.availability-status {
+    font-size: 0.9rem;
+    font-weight: 500;
+    padding: 0.7rem 1rem;
+    border-radius: var(--radius-sm);
+    margin-bottom: 0.8rem;
+    background: var(--green-soft);
+    color: var(--green);
+}
+
+.availability-status.closed,
+.availability-status.full {
+    background: var(--danger-soft);
+    color: var(--danger);
+}
+
+.horaires-mini-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 0.87rem;
+}
+
+.horaires-mini-table td {
+    padding: 0.45rem 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.horaires-mini-table td:last-child {
+    text-align: right;
+    color: var(--ink);
+    font-weight: 500;
+}
+
+.recap-box {
+    background: var(--surface);
+    border: 1.5px solid var(--border);
+    border-top: 4px solid var(--gold);
+    border-radius: var(--radius-md);
+    padding: 2.25rem;
+    max-width: 680px;
+    margin: 0 auto;
+    box-shadow: var(--shadow-md);
+}
+
+.recap-details {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    margin: 1.5rem 0;
+    padding: 1.25rem;
+    background: var(--cream);
+    border-radius: var(--radius-sm);
+}
+
+.recap-item span {
+    display: block;
+    font-size: 0.76rem;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--ink-muted);
+    font-weight: 600;
+}
+
+.recap-item strong {
+    font-size: 1rem;
+    color: var(--green);
+}
