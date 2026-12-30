@@ -1,0 +1,8 @@
+# D01 / D21 : Interdire l'accès HTTP direct au dossier database/
+<IfModule mod_authz_core.c>
+    Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+</IfModule>
