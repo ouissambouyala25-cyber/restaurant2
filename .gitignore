@@ -1,0 +1,21 @@
+# Documentation interne / consignes (ne pas publier dans le dépôt Git)
+docs/
+
+# Configuration locale contenant les identifiants de base de données
+config/config.php
+
+# Journaux d'e-mails locaux et fichiers temporaires
+app/logs/*.log
+*.tmp
+*.bak
+.DS_Store
+Thumbs.db
+
+# Uploads générés localement par l'admin (garder les images de démo du dépôt)
+assets/images/uploads/*
+!assets/images/uploads/.gitkeep
+!assets/images/uploads/.htaccess
+
+# Environnement IDE
+.vscode/
+.idea/
